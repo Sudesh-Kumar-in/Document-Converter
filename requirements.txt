@@ -1,0 +1,11 @@
+aiogram>=3.15,<3.25
+aiosqlite>=0.20,<0.21
+pydantic>=2.9,<3.0
+pydantic-settings>=2.6,<3.0
+python-dotenv>=1.0,<2.0
+Pillow>=10.4,<11.0
+PyMuPDF>=1.24,<1.25
+pdf2docx>=0.5.8,<0.6
+python-docx>=1.1,<2.0
+openpyxl>=3.1,<4.0
+ocrmypdf>=16.0,<18.0

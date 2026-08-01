@@ -1,0 +1,12 @@
+.git
+.gitignore
+.env
+__pycache__
+*.pyc
+.venv
+venv
+storage/tmp/*
+!storage/tmp/.gitkeep
+logs/*.log
+!logs/.gitkeep
+README.md
